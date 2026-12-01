@@ -1,0 +1,19 @@
+{
+  "name": "كتالوج الحكمة",
+  "short_name": "الحكمة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e7e1d4",
+  "theme_color": "#24382e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
